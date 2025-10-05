@@ -38,6 +38,7 @@ src
 - **Screenshots**: Automatic capture on test failure
 - **Parallel Execution**: TestNG support for parallel test execution
 - **HTML Reports**: Comprehensive test execution reports
+- **Self-Healing Locators**: Smart element location that adapts to UI changes
 
 ## 📚 Libraries & Tools Used
 
@@ -118,6 +119,11 @@ Feel free to fork this repository, create a branch, and submit a pull request. I
 - [ ] Add more robust reporting with Extent Reports
 - [ ] Docker integration for containerized execution
 - [ ] CI/CD pipeline integration
+
+For detailed information about planned AI improvements and future enhancements, please refer to [Improvements_InPipeline.md](Improvements_InPipeline.md)
+- Enhanced test result analysis and reporting
+- Tools to consider: GPT models, BERT
+
 
 ## 📬 Contact
 
