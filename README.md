@@ -121,8 +121,6 @@ Feel free to fork this repository, create a branch, and submit a pull request. I
 - [ ] CI/CD pipeline integration
 
 For detailed information about planned AI improvements and future enhancements, please refer to [Improvements_InPipeline.md](Improvements_InPipeline.md)
-- Enhanced test result analysis and reporting
-- Tools to consider: GPT models, BERT
 
 
 ## 📬 Contact
